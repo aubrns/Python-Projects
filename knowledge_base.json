@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "question": "Hi",
+      "answer": "Hey"
+    },
+    {
+      "question": "Hey",
+      "answer": "What's up"
+    },
+    {
+      "question": "What're you doing?",
+      "answer": "Nothing"
+    },
+    {
+      "question": "...",
+      "answer": "Elipses"
+    },
+    {
+      "question": "huh",
+      "answer": "what "
+    }
+  ]
+}
